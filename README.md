@@ -38,7 +38,7 @@
 ---
 
 <!-- ABOUT ME -->
-<h2 align="center">👨‍💻 About Me</h2>
+<h2 align="center">👾 About Me</h2>
 
 <p align="center">
   I'm <strong>Suryadeep Banerjee</strong>, a Computer Science Engineering student interested in building reliable software systems.
@@ -161,24 +161,24 @@
 
 ---
 
-<h2 align="center">📊 GitHub Analytics</h2>
+<h2 align="center">💤 GitHub Analytics</h2>
 
 <p align="center">
   <img
     height="180"
-    src="https://github-readme-stats.vercel.app/api?username=suryadeepbanerjeein&show_icons=true&theme=radical&hide_border=true&cache_seconds=86400"
+    src="https://github-stats-extended.vercel.app/api?username=suryadeepbanerjeein&show_icons=true&theme=radical&hide_border=true&bg_color=00000000"
     alt="GitHub Statistics"
   />
   <img
     height="180"
-    src="https://streak-stats.demolab.com/?user=suryadeepbanerjeein&theme=radical&hide_border=true"
+    src="https://streak-stats.demolab.com/?user=suryadeepbanerjeein&theme=radical&hide_border=true&background=00000000"
     alt="GitHub Streak"
   />
 </p>
 
 <p align="center">
   <img
-    src="https://github-readme-stats.vercel.app/api/top-langs/?username=suryadeepbanerjeein&layout=compact&theme=radical&hide_border=true"
+    src="https://github-stats-extended.vercel.app/api/top-langs/?username=suryadeepbanerjeein&theme=radical&hide_border=true&bg_color=00000000"
     alt="Most Used Languages"
   />
 </p>
