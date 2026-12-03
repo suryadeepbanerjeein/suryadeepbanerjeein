@@ -109,11 +109,11 @@
         <code>Expo</code> <code>React Native</code> <code>Supabase</code> <code>Resend</code>
       </p>
       <p align="center">
-        <a href="https://github.com/suryadeepbanerjeein/Bill-Reminder">
-          <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
-        </a>
         <a href="https://billreminder.suryadeepbanerjee.in/">
           <img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+        </a>
+        <a href="https://github.com/suryadeepbanerjeein/Bill-Reminder">
+          <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
         </a>
       </p>
     </td>
