@@ -1,4 +1,3 @@
- 
 <!--
   GitHub Profile README
   Username: suryadeepbanerjeein
@@ -81,6 +80,17 @@
   <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 </p>
+
+---
+
+<!-- CERTIFICATIONS & BADGES -->
+<h2 align="center">🏅 Certifications & Badges</h2>
+
+<div align="center">
+  <a href="https://www.credly.com/badges/c296f6d8-cfa3-4c8b-b79e-f7dec1489b08" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" alt="AWS Certification Badge" width="150" />
+  </a>
+</div>
 
 ---
 
@@ -201,4 +211,3 @@
   />
   <sub>Thanks for visiting my profile! ⭐</sub>
 </div>
-
