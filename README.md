@@ -109,7 +109,7 @@
         <code>Expo</code> <code>React Native</code> <code>Supabase</code> <code>Resend</code>
       </p>
       <p align="center">
-        <a href="https://github.com/suryadeepbanerjee/Bill-Reminder">
+        <a href="https://github.com/suryadeepbanerjeein/Bill-Reminder">
           <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
         </a>
         <a href="https://billreminder.suryadeepbanerjee.in/">
@@ -130,6 +130,9 @@
         <a href="https://coralreef.suryadeepbanerjee.in/">
           <img src="https://img.shields.io/badge/Live_Dashboard-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Dashboard" />
         </a>
+        <a href="https://github.com/suryadeepbanerjeein/CoralReef">
+          <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
+        </a>
       </p>
     </td>
   </tr>
@@ -144,6 +147,9 @@
         <code>Python</code> <code>Geospatial Analysis</code> <code>Backend Engineering</code>
       </p>
       <p align="center">
+        <a href="https://infradrishti.suryadeepbanerjee.in/">
+          <img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
+        </a>
         <a href="https://github.com/suryadeepbanerjeein/InfraDrishti">
           <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
         </a>
