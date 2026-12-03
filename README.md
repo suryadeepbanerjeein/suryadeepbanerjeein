@@ -112,7 +112,7 @@
         <a href="https://billreminder.suryadeepbanerjee.in/">
           <img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
         </a>
-        <a href="https://github.com/suryadeepbanerjeein/Bill-Reminder">
+        <a href="https://github.com/suryadeepbanerjeein/Bill_Reminder">
           <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
         </a>
       </p>
@@ -130,7 +130,7 @@
         <a href="https://coralreef.suryadeepbanerjee.in/">
           <img src="https://img.shields.io/badge/Live_Dashboard-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Dashboard" />
         </a>
-        <a href="https://github.com/suryadeepbanerjeein/CoralReef">
+        <a href="https://github.com/suryadeepbanerjeein/Coral_Reef">
           <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
         </a>
       </p>
@@ -150,7 +150,7 @@
         <a href="https://infradrishti.suryadeepbanerjee.in/">
           <img src="https://img.shields.io/badge/Live_Demo-00D4FF?style=for-the-badge&logo=vercel&logoColor=white" alt="Live Demo" />
         </a>
-        <a href="https://github.com/suryadeepbanerjeein/InfraDrishti">
+        <a href="https://github.com/suryadeepbanerjeein/Infra_Drishti">
           <img src="https://img.shields.io/badge/Repository-181717?style=for-the-badge&logo=github&logoColor=white" alt="Repository" />
         </a>
       </p>
