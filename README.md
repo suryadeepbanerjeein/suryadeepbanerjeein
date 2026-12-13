@@ -87,17 +87,8 @@
 <h2 align="center">🏅 Certifications & Badges</h2>
 
 <div align="center">
-  <a href="https://www.credly.com/badges/c296f6d8-cfa3-4c8b-b79e-f7dec1489b08" target="_blank">
-    <img src="https://images.credly.com/size/680x680/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" alt="AWS Certification Badge" width="150" />
-  </a>
+  <a href="https://www.credly.com/badges/c296f6d8-cfa3-4c8b-b79e-f7dec1489b08"><img src="https://images.credly.com/size/680x680/images/bb3211c0-a562-44ec-a8b5-df54deb0e5e9/blob" alt="AWS Cloud Developing" height="190" align="middle"/></a>&nbsp;&nbsp;<a href="https://www.credly.com/badges/1348b42d-4260-41ec-aa3d-bd39e284e486"><img src="https://images.credly.com/size/680x680/images/5bdd6a39-3e03-4444-9510-ecff80c9ce79/image.png" alt="Cisco Networking Basics" height="150" align="middle"/></a>
 </div>
-
-<div align="center">
-  <a href="https://www.credly.com/badges/1348b42d-4260-41ec-aa3d-bd39e284e486" target="_blank">
-    <img src="https://images.credly.com/size/680x680/images/1348b42d-4260-41ec-aa3d-bd39e284e486/blob" alt="Cisco Certification Badge" width="150" />
-  </a>
-</div>
-
 
 ---
 
