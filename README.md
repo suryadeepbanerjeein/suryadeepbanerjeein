@@ -92,6 +92,13 @@
   </a>
 </div>
 
+<div align="center">
+  <a href="https://www.credly.com/badges/1348b42d-4260-41ec-aa3d-bd39e284e486" target="_blank">
+    <img src="https://images.credly.com/size/680x680/images/1348b42d-4260-41ec-aa3d-bd39e284e486/blob" alt="Cisco Certification Badge" width="150" />
+  </a>
+</div>
+
+
 ---
 
 <!-- FEATURED PROJECTS -->
